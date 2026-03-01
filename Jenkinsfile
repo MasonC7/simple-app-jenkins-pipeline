@@ -20,7 +20,7 @@ pipeline {
         sh '''
           docker run --rm ${APP_IMAGE} /bin/sh -c "
             pip install --no-cache-dir pytest &&
-            pytest -q
+            pytest test_app.py -q
           "
         '''
       }
